@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5f2">
+<title>heart stuck — your way forward</title>
+<style>
+:root{--bg:#f7f5f2;--paper:#fffefa;--ink:#242321;--muted:#77736d;--line:#e9e4dc;--rose:#c87568;--rosebg:#f4e7e3;--sage:#71866e;--sagebg:#eaf0e8;--dark:#272725}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1160px;margin:auto;padding:0 22px}.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.logo{font-weight:850;letter-spacing:-1px;font-size:21px}.logo i{font-style:normal;color:var(--rose)}.tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}.topright{display:flex;gap:10px;align-items:center}.pill{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:8px 13px;font-size:12px}.layout{display:grid;grid-template-columns:215px 1fr;gap:28px;padding-top:26px}.side{position:sticky;top:18px;height:max-content}.side-label{font-size:10px;letter-spacing:1.5px;color:#aaa39a;margin:20px 10px 8px;text-transform:uppercase}.navbtn{display:flex;width:100%;border:0;background:transparent;text-align:left;padding:11px 12px;border-radius:11px;color:var(--muted);font-size:13px;gap:10px;align-items:center}.navbtn.active,.navbtn:hover{background:var(--rosebg);color:#8e4f47}.navbtn span{width:19px;text-align:center}.side-note{margin-top:26px;padding:17px;background:var(--sagebg);border-radius:15px;font:17px/1.4 Georgia,serif}.side-note small{display:block;font:10px system-ui;color:var(--sage);margin-top:10px;text-transform:uppercase;letter-spacing:1px}.main{min-width:0;padding-bottom:60px}.view{display:none}.view.active{display:block}.welcome{padding:26px 0 20px}.eyebrow{color:var(--rose);font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.welcome h1{font-size:clamp(35px,5vw,54px);letter-spacing:-2.5px;line-height:1.04;margin:12px 0}.welcome p{color:var(--muted);max-width:600px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:19px}.stat{font-size:28px;font-weight:750;letter-spacing:-1px;margin-top:7px}.muted{color:var(--muted);font-size:12px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:30px 0 13px}.section-title h2{font-size:22px;letter-spacing:-.8px;margin:3px 0}.btn{border:0;border-radius:99px;padding:11px 17px;font-size:12px;font-weight:750}.primary{background:var(--dark);color:#fff}.primary:hover{background:var(--rose)}.soft{background:var(--rosebg);color:#8e4f47}.outline{border:1px solid var(--line);background:transparent;color:var(--ink)}.hero-panel{background:var(--rosebg);border:0;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero-panel h2{font:27px/1.18 Georgia,serif;margin:7px 0}.hero-panel p{color:#78635e;font-size:12px;max-width:440px}.progress{height:7px;background:#eee9e2;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{height:100%;display:block;background:var(--sage);width:0;transition:width .2s}.moods{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.choice{background:white;border:1px solid var(--line);border-radius:99px;padding:9px 13px;font-size:12px;color:var(--muted)}.choice.selected{background:var(--rosebg);border-color:#d7a39a;color:#884c44}.field{width:100%;border:1px solid var(--line);border-radius:12px;background:white;padding:12px;outline:none;font-size:13px}.field:focus{border-color:var(--rose)}textarea.field{min-height:130px;resize:vertical}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.task{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.task:last-child{border:0}.task input{accent-color:var(--sage);margin-top:4px}.task.done span{text-decoration:line-through;color:#999}.daylist{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.daycard{border:1px solid var(--line);background:var(--paper);border-radius:15px;padding:16px}.daycard.done{background:var(--sagebg);border-color:#d7e1d3}.daycard b{font-size:10px;color:var(--rose);letter-spacing:1px}.daycard h3{font-size:15px;margin:6px 0}.daycard p{font-size:12px;color:var(--muted);min-height:38px;margin:0 0 12px}.daycard button{font-size:11px}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}.prompt{font:21px/1.35 Georgia,serif;margin:12px 0}.chatbox{background:#f4f1ec;border-radius:15px;padding:15px;margin:13px 0}.bubble{background:white;border-radius:14px 14px 14px 3px;padding:12px;font-size:13px;max-width:90%}.reply{margin-top:10px;font-size:12px;color:var(--muted)}.listline{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;font-size:13px}.listline:last-child{border:0}.small{font-size:10px;color:var(--muted)}.notice{font-size:11px;color:var(--muted);line-height:1.5;margin-top:12px}.empty{padding:25px;text-align:center;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:10px;margin-top:35px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#292927;color:white;padding:11px 17px;border-radius:99px;font-size:12px;display:none;z-index:10}.toast.show{display:block}.badge-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fffefa;border-radius:99px;padding:8px 11px;font-size:11px;color:#625b54}.badge-chip.locked{opacity:.45}.mission-done{background:var(--sagebg);border-color:#d7e1d3}
+@media(max-width:760px){.layout{display:block;padding-top:10px}.side{position:static;display:flex;overflow:auto;gap:4px;padding:8px 0}.side-label,.side-note{display:none}.navbtn{white-space:nowrap;width:auto;padding:9px 12px}.navbtn span{display:none}.cards{grid-template-columns:repeat(3,1fr);gap:7px}.card{padding:12px}.stat{font-size:22px}.muted{font-size:10px}.welcome{padding-top:24px}.hero-panel{align-items:flex-start;flex-direction:column}.daylist,.two{grid-template-columns:1fr}.section-title{margin-top:24px}.top{height:62px}}
+</style>
+</head>
+<body>
+<header class="shell top"><div><div class="logo">heart<i>stuck</i>.</div><div class="tag">a softer place to start again</div></div><div class="topright"><span class="pill" id="todayLabel">Your space</span></div></header>
+<div class="shell layout">
+<aside class="side">
+ <div class="side-label">Your space</div>
+ <button class="navbtn active" data-view="home"><span>⌂</span> Overview</button>
+ <button class="navbtn" data-view="journey"><span>↗</span> 30-day journey</button>
+ <button class="navbtn" data-view="boundaries"><span>♡</span> Boundaries</button>
+ <button class="navbtn" data-view="growth"><span>✳</span> Build yourself</button>
+ <button class="navbtn" data-view="journal"><span>▤</span> Journal</button>
+ <button class="navbtn" data-view="companion"><span>☼</span> Reflection space</button>
+ <div class="side-note">“You can miss what was, and still make room for what comes next.”<small>A reminder for today</small></div>
+</aside>
+<main class="main">
+<section class="view active" id="home">
+ <div class="welcome"><div class="eyebrow">Your next chapter starts here</div><h1>Come back to<br>yourself.</h1><p>There is no perfect timeline for healing. Start with what you can manage today. This space is yours — no pressure, no pretending.</p></div>
+ <div class="cards">
+  <div class="card"><div class="muted">Journey progress</div><div class="stat" id="homeProgress">0%</div><div class="muted">30 days, at your pace</div></div>
+  <div class="card"><div class="muted">Days of boundaries</div><div class="stat" id="homeStreak">0</div><div class="muted">Tracked by you</div></div>
+  <div class="card"><div class="muted">Journal entries</div><div class="stat" id="homeEntries">0</div><div class="muted">Thoughts you've saved</div></div>
+ </div>
+ <div class="panel" id="progressHub">
+  <div class="row" style="justify-content:space-between;align-items:flex-start"><div><div class="eyebrow">Your growth, at your pace</div><h2 style="margin:5px 0 2px">Level <span id="levelNumber">1</span> · <span id="levelName">Starting point</span></h2><div class="muted"><span id="xpNumber">0</span> XP earned · <span id="xpNext">100</span> XP to next level</div></div><div style="font-size:28px">✦</div></div>
+  <div class="progress"><span id="xpBar"></span></div>
+  <div class="cards" style="margin:16px 0 0"><div><div class="muted">Current streak</div><div class="stat" id="streakNumber">0</div><div class="muted">consecutive active days · no penalty for breaks</div></div><div><div class="muted">Activities done</div><div class="stat" id="activityNumber">0</div><div class="muted">small steps count</div></div><div><div class="muted">Milestones</div><div class="stat" id="badgeNumber">0</div><div class="muted">earned badges</div></div></div>
+  <div class="section-title"><div><div class="eyebrow">Little wins add up</div><h2 style="font-size:17px">Your achievements</h2></div></div><div id="badgeShelf" class="row"><span class="muted">Your first achievement is waiting.</span></div>
+ </div>
+ <div class="section-title"><div><div class="eyebrow">A reason to come back</div><h2>Today's mission</h2></div><span class="pill">+20 XP</span></div>
+ <div class="panel" id="missionPanel"><div class="eyebrow" id="missionDay">TODAY</div><h2 id="missionTitle" style="font:24px Georgia,serif;margin:8px 0">Take one small step</h2><p class="muted" id="missionText">A small action for yourself is enough.</p><button class="btn primary" id="missionDone">Complete today's mission</button><p class="notice" id="missionNote">One mission per day. No catching up, no pressure.</p></div>
+ <div class="panel" style="margin-top:14px"><div class="eyebrow">Your week in review</div><h2 style="font:23px Georgia,serif;margin:7px 0">Look how far you've shown up.</h2><p class="muted" id="weeklySummary">Your weekly reflection will appear as you complete small steps.</p><div class="small">Updates automatically as you use HEARTSTUCK.</div></div>
+ <div class="panel hero-panel"><div><div class="eyebrow">Today's gentle focus</div><h2>Don't rush your own healing.</h2><p>Pick one small action that supports the person you're becoming. It doesn't have to be impressive to matter.</p></div><button class="btn primary" onclick="go('growth')">Find a small step ↗</button></div>
+ <div class="section-title"><div><div class="eyebrow">A moment to check in</div><h2>How are you feeling today?</h2></div></div>
+ <div class="panel"><p class="muted">Choose what feels closest. Your feelings can change, and that's okay.</p><div class="moods" id="moodChoices"><button class="choice">Okay</button><button class="choice">Sad</button><button class="choice">Angry</button><button class="choice">Lonely</button><button class="choice">Numb</button><button class="choice">Hopeful</button><button class="choice">Confused</button></div><div class="muted" id="moodFeedback">You don't need to judge how you feel.</div></div>
+ <div class="section-title"><div><div class="eyebrow">Keep it simple</div><h2>Your small care checklist</h2></div></div>
+ <div class="panel" id="dailyTasks"><label class="task"><input type="checkbox"><span>Drink water and eat something nourishing.</span></label><label class="task"><input type="checkbox"><span>Get a little fresh air or move your body.</span></label><label class="task"><input type="checkbox"><span>Talk to someone I trust.</span></label><label class="task"><input type="checkbox"><span>Do one thing that is just for me.</span></label></div>
+</section>
+
+<section class="view" id="journey">
+ <div class="welcome"><div class="eyebrow">A guided reset</div><h1>30 days.<br>One step at a time.</h1><p>This is a flexible guide, not a challenge you can fail. Repeat a day, take a break, or move at your own pace.</p></div>
+ <div class="panel"><div class="row" style="justify-content:space-between"><b>Your progress</b><b id="journeyCount">0 / 30</b></div><div class="progress"><span id="journeyBar"></span></div><div class="muted">Your steps are saved in this browser on this device. You can move at your own pace.</div></div>
+ <div class="section-title"><div><div class="eyebrow">The journey</div><h2>30 gentle steps</h2></div><button class="btn outline" onclick="resetJourney()">Reset progress</button></div>
+ <div class="daylist" id="dayList"></div>
+</section>
+
+<section class="view" id="boundaries">
+ <div class="welcome"><div class="eyebrow">Protect your peace</div><h1>Boundaries are<br>self-respect.</h1><p>This tracker is not about winning, proving a point, or making someone miss you. It's about noticing what helps you feel safe and steady.</p></div>
+ <div class="two">
+  <div class="panel"><div class="eyebrow">Your boundary tracker</div><h2 style="margin:6px 0">Days you chose your peace</h2><div class="stat" id="boundaryCount">0</div><p class="muted">Count a day when you honoured a boundary that matters to you. A difficult day doesn't erase your progress.</p><button class="btn primary" id="boundaryBtn">Log today</button><div class="notice" id="boundaryStatus">You decide what a healthy boundary looks like.</div></div>
+  <div class="panel"><div class="eyebrow">A boundary reminder</div><div class="prompt">You don't owe constant access to someone who leaves you feeling unsettled.</div><p class="muted">You can mute, unfollow, pause contact, or choose a conversation later. Make choices for your wellbeing, not to get a reaction.</p></div>
+ </div>
+ <div class="section-title"><div><div class="eyebrow">If you feel the urge to reach out</div><h2>Pause before you act.</h2></div></div>
+ <div class="panel"><div class="task"><span>1.</span><span>Take three slow breaths. Put your phone down for a moment.</span></div><div class="task"><span>2.</span><span>Ask: what am I hoping this message will make me feel?</span></div><div class="task"><span>3.</span><span>Write the message in your journal first. You don't have to send it.</span></div><div class="task"><span>4.</span><span>Reach out to a trusted friend if you need support.</span></div></div>
+ </section>
+
+<section class="view" id="growth">
+ <div class="welcome"><div class="eyebrow">Build a life that feels like yours</div><h1>Become your<br>own next chapter.</h1><p>Not to prove anything to an ex. Not to become worthy of love. Because your life deserves care, curiosity and growth.</p></div>
+ <div class="two">
+  <div class="panel"><div class="eyebrow">Body</div><h3>Care for your body</h3><p class="muted">Choose movement that feels good, get enough rest, and eat regularly. Progress isn't punishment.</p><label class="task"><input type="checkbox" class="growthCheck"><span>Move for 10–20 minutes.</span></label><label class="task"><input type="checkbox" class="growthCheck"><span>Drink water throughout the day.</span></label></div>
+  <div class="panel"><div class="eyebrow">Mind</div><h3>Make room to grow</h3><p class="muted">Learn something, read a few pages, or make time for a hobby you put aside.</p><label class="task"><input type="checkbox" class="growthCheck"><span>Spend 15 minutes learning.</span></label><label class="task"><input type="checkbox" class="growthCheck"><span>Do something creative or fun.</span></label></div>
+  <div class="panel"><div class="eyebrow">People</div><h3>Reconnect with your world</h3><p class="muted">Healthy connection helps. You don't have to isolate to heal.</p><label class="task"><input type="checkbox" class="growthCheck"><span>Check in with someone I trust.</span></label><label class="task"><input type="checkbox" class="growthCheck"><span>Make a plan with a friend or family member.</span></label></div>
+  <div class="panel"><div class="eyebrow">Purpose</div><h3>Make plans for you</h3><p class="muted">Your future is still yours. Give it one small thing to look forward to.</p><label class="task"><input type="checkbox" class="growthCheck"><span>Write one personal goal.</span></label><label class="task"><input type="checkbox" class="growthCheck"><span>Take one tiny step toward it.</span></label></div>
+ </div>
+ <div class="section-title"><div><div class="eyebrow">A promise to yourself</div><h2>What do you want to work on?</h2></div></div>
+ <div class="panel"><input id="goalInput" class="field" placeholder="e.g. Get consistent with football practice"><div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn primary" id="saveGoal">Save my goal</button></div><div id="goalSaved" class="muted" style="margin-top:10px"></div></div>
+</section>
+
+<section class="view" id="journal">
+ <div class="welcome"><div class="eyebrow">A page with no judgement</div><h1>Let it out.<br>Make sense of it.</h1><p>You can write the messy version. You don't have to make it sound wise or positive.</p></div>
+ <div class="panel"><label class="muted" for="journalText">Today's entry</label><div class="prompt" id="journalPrompt">What do I need most from myself today?</div><textarea id="journalText" class="field" placeholder="Start wherever you are..."></textarea><div class="row" style="justify-content:space-between;margin-top:12px"><span class="muted" id="journalMsg">Saved entries stay on this device.</span><button class="btn primary" id="saveEntry">Save entry</button></div></div>
+ <div class="section-title"><div><div class="eyebrow">Your reflections</div><h2>Past entries</h2></div></div><div class="panel" id="entryList"><div class="empty">Your saved entries will appear here.</div></div>
+ <p class="notice">Privacy: this demo stores entries locally in your browser, not in a secure online account. Anyone who can use this browser profile may be able to access them. Avoid entering passwords or highly sensitive details.</p>
+</section>
+
+<section class="view" id="companion">
+ <div class="welcome"><div class="eyebrow">A little space to think</div><h1>You don't have<br>to figure it all out.</h1><p>This reflection space offers prompts to help you slow down and hear your own thoughts. It's not an AI therapist or a substitute for human support.</p></div>
+ <div class="panel"><div class="eyebrow">Try this reflection</div><div class="prompt" id="companionPrompt">What feels hardest about today — and what would make the next hour a little easier?</div><div class="row"><button class="btn soft" id="nextPrompt">Another prompt ↗</button><button class="btn outline" onclick="go('journal')">Write about it</button></div></div>
+ <div class="section-title"><div><div class="eyebrow">When things feel too heavy</div><h2>Reach for real support.</h2></div></div>
+ <div class="panel"><p class="muted">Talk to a trusted friend, family member, school counsellor or mental-health professional. If you feel unsafe or might hurt yourself, contact emergency services or a crisis support service in your area now. You deserve real people in your corner.</p></div>
+</section>
+<div class="footer">HEARTSTUCK · Heal. Rebuild. Become. · Progress is saved in this browser on this device. This is a self-reflection and wellbeing tool, not medical care.</div>
+</main></div><div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem('hs2_'+k))??d}catch{return d}};
+const write=(k,v)=>localStorage.setItem('hs2_'+k,JSON.stringify(v));
+const localDate=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+function toast(t){let el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)}
+function go(id){$$('.view').forEach(v=>v.classList.toggle('active',v.id===id));$$('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.view===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='journal')renderEntries()}
+$$('.navbtn').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));
+$('#todayLabel').textContent=new Intl.DateTimeFormat(undefined,{weekday:'short',month:'short',day:'numeric'}).format(new Date());
+const days=[
+['Let it be real','Name what you feel without judging it. Try: “Right now, I feel…”'],
+['Care for your body','Eat something nourishing, drink water and rest. Your body needs care.'],
+['Make a little space','Consider muting reminders or taking a break from checking their updates.'],
+['Reach out','Message someone you trust. You do not have to carry everything alone.'],
+['Remember what is yours','Do one thing you enjoyed before the relationship.'],
+['Let the feelings move','Walk, stretch, cry, write or sit quietly. Feelings do not need to be rushed.'],
+['Notice what helps','Write down one thing that made today a little easier.'],
+['Make your space kinder','Tidy one small area or change something in your room.'],
+['Move gently','Choose movement that feels good, not exercise as punishment.'],
+['Set a phone boundary','Choose one time today to be away from social media.'],
+['Name your needs','What do you need in a healthy relationship and in a friendship?'],
+['Practice self-talk','Speak to yourself as you would to a close friend.'],
+['Reconnect with a hobby','Give 20 minutes to music, sport, art, reading or something you enjoy.'],
+['Remember your strengths','List three qualities you value in yourself.'],
+['Rest without guilt','Take a proper break. Rest is part of rebuilding.'],
+['Reflect without blame','What did this relationship teach you about your needs?'],
+['Choose your circle','Spend time with people who respect and encourage you.'],
+['Try something new','Take one small step outside your usual routine.'],
+['Create a future plan','Write one thing you want to look forward to this month.'],
+['Practice a boundary','Choose one boundary that protects your peace and wellbeing.'],
+['Celebrate a small win','Notice something you handled better than you thought you could.'],
+['Learn something','Spend a little time building a skill that matters to you.'],
+['Do something for your confidence','Wear something you like, finish a task or try something brave.'],
+['Make room for joy','Watch something funny, listen to music or do something playful.'],
+['Forgive the imperfect days','A hard day does not erase the work you have done.'],
+['Write your non-negotiables','List the respect, honesty and care you want in future relationships.'],
+['Check your progress','What feels different now, even if it is small?'],
+['Give yourself encouragement','Write a note to yourself for the days that feel difficult.'],
+['Choose one next goal','Pick one goal that has nothing to do with your past relationship.'],
+['Keep choosing yourself','Decide which habits and boundaries you want to carry forward.']
+];
+let completed=read('days',[]);
+function renderDays(){ $('#dayList').innerHTML=days.map((d,i)=>`<article class="daycard ${completed.includes(i)?'done':''}"><b>DAY ${String(i+1).padStart(2,'0')}</b><h3>${d[0]}</h3><p>${d[1]}</p><button class="btn ${completed.includes(i)?'soft':'outline'}" data-day="${i}">${completed.includes(i)?'Completed ✓':'Mark complete +'}</button></article>`).join('');$$('[data-day]').forEach(b=>b.onclick=()=>{let i=+b.dataset.day;completed=completed.includes(i)?completed.filter(x=>x!==i):[...completed,i];write('days',completed);renderDays();renderStats()});$('#journeyCount').textContent=`${completed.length} / 30`;$('#journeyBar').style.width=(completed.length/30*100)+'%';}
+function renderStats(){let entries=read('entries',[]),boundary=read('boundary',[]);$('#homeProgress').textContent=Math.round(completed.length/30*100)+'%';$('#homeStreak').textContent=boundary.length;$('#homeEntries').textContent=entries.length;$('#boundaryCount').textContent=boundary.length;}
+function resetJourney(){if(confirm('Reset your 30-day journey progress?')){completed=[];write('days',completed);renderDays();renderStats();toast('Journey progress reset')}}
+renderDays();renderStats();
+$$('#moodChoices .choice').forEach(b=>b.onclick=()=>{$$('#moodChoices .choice').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');write('mood',b.textContent);$('#moodFeedback').textContent=`You checked in as feeling ${b.textContent.toLowerCase()}. Be gentle with yourself.`});
+$$('#dailyTasks input').forEach((c,i)=>{c.checked=read('tasks',[]).includes(i);c.closest('.task').classList.toggle('done',c.checked);c.onchange=()=>{let a=read('tasks',[]);a=c.checked?[...new Set([...a,i])]:a.filter(x=>x!==i);write('tasks',a);c.closest('.task').classList.toggle('done',c.checked)}});
+let boundary=read('boundary',[]);function boundaryRender(){$('#boundaryCount').textContent=boundary.length;let today=localDate();$('#boundaryBtn').disabled=boundary.includes(today);$('#boundaryBtn').textContent=boundary.includes(today)?'Today logged ✓':'Log today';$('#boundaryStatus').textContent=boundary.includes(today)?'You showed up for yourself today.':'Only log a day if you chose a boundary that supports your wellbeing.'}
+$('#boundaryBtn').onclick=()=>{let today=localDate();if(!boundary.includes(today)){boundary.push(today);write('boundary',boundary);boundaryRender();renderStats();toast('A small choice for your peace ✓')}};boundaryRender();
+$('#saveGoal').onclick=()=>{let v=$('#goalInput').value.trim();if(!v)return toast('Write a goal first');write('goal',v);$('#goalSaved').textContent='Your goal: '+v;toast('Goal saved')};$('#goalInput').value=read('goal','');if(read('goal',''))$('#goalSaved').textContent='Your goal: '+read('goal','');
+const prompts=['What feels hardest about today — and what would make the next hour a little easier?','What are you missing: the person, the routine, the feeling, or the future you imagined?','What is one thing you wish someone understood about how you feel?','What would choosing yourself look like in one small action today?','What have you handled recently that deserves more credit?','If your closest friend felt this way, what would you want them to hear?'];
+$('#nextPrompt').onclick=()=>{$('#companionPrompt').textContent=prompts[Math.floor(Math.random()*prompts.length)]};
+$('#journalPrompt').textContent=prompts[0];let entries=read('entries',[]);
+$('#saveEntry').onclick=()=>{let v=$('#journalText').value.trim();if(!v)return toast('Write a little before saving');entries.unshift({date:new Date().toLocaleString(),text:v});write('entries',entries);$('#journalText').value='';$('#journalMsg').textContent='Saved on this device ✓';renderEntries();renderStats();toast('Journal entry saved')};
+function renderEntries(){entries=read('entries',[]);$('#entryList').innerHTML=entries.length?entries.map((e,i)=>`<div class="listline"><div><b>${e.date}</b><div class="muted">${e.text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).slice(0,130)}${e.text.length>130?'…':''}</div></div><button class="btn outline" data-delete="${i}">Delete</button></div>`).join(''):'<div class="empty">Your saved entries will appear here.</div>';$$('[data-delete]').forEach(b=>b.onclick=()=>{if(confirm('Delete this journal entry?')){entries.splice(+b.dataset.delete,1);write('entries',entries);renderEntries();renderStats()}})}
+renderEntries();
+</script>
+
+<script>
+// HEARTSTUCK progression layer: gentle rewards, daily missions and milestones.
+(()=>{
+ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+ const read=(k,d)=>{try{return JSON.parse(localStorage.getItem('hs2_'+k))??d}catch{return d}};
+ const write=(k,v)=>localStorage.setItem('hs2_'+k,JSON.stringify(v));
+ const localDate=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+ const dateOffset=(n)=>{const d=new Date();d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+ const missions=[
+  ['Give yourself ten quiet minutes','Put your phone down, take a breath and give yourself a little space.'],
+  ['Do one thing you have been putting off','Choose a tiny task that will make tomorrow feel lighter.'],
+  ['Reconnect with something you love','Spend a little time with music, sport, art or a hobby that feels like you.'],
+  ['Reach out to someone safe','Send a message to a friend or family member you trust.'],
+  ['Write what you wish you could say','Put it in your journal. You do not have to send it.'],
+  ['Make your space feel better','Tidy one small corner, change your sheets or open a window.'],
+  ['Notice one thing you handled','Give yourself credit for something that was difficult.'],
+  ['Take a break from checking','Give yourself a little time away from their profile or old messages.'],
+  ['Move in a way that feels good','Stretch, walk, dance or simply get some fresh air.'],
+  ['Make one plan for yourself','Choose something small you can look forward to this week.'],
+  ['Write down what you need','Name one thing you need more of and one thing you need less of.'],
+  ['Do something kind for future you','Prepare, organise or start one small thing that will help you later.']
+ ];
+ const date=localDate(); const dayNum=Math.floor((new Date(date+'T12:00:00')-new Date('2026-01-01T12:00:00'))/86400000);
+ const mission=missions[((dayNum%missions.length)+missions.length)%missions.length];
+ const levelNames=['Starting point','Finding your feet','Choosing yourself','Building strength','Growing forward','Becoming'];
+ let xp=read('xp',0), events=read('xpEvents',[]), active=read('activeDays',[]), missionsDone=read('missionsDone',[]);
+ const badges=[
+  ['first-step','🌱','First step','Complete your first activity',()=>events.length>=1],
+  ['showed-up','☀️','You showed up','Be active on 3 different days',()=>active.length>=3],
+  ['week-one','🧭','Finding your way','Complete 7 journey days',()=>read('days',[]).length>=7],
+  ['open-book','📖','Let it out','Save your first journal entry',()=>read('entries',[]).length>=1],
+  ['boundary','🛡️','Protecting your peace','Log your first boundary day',()=>read('boundary',[]).length>=1],
+  ['mission-three','✨','Little by little','Complete 3 daily missions',()=>missionsDone.length>=3],
+  ['thirty-days','🏁','A new chapter','Complete all 30 journey steps',()=>read('days',[]).length>=30]
+ ];
+ function uniquePush(arr,v){if(!arr.includes(v))arr.push(v);return arr}
+ function markActive(){active=uniquePush(active,date);write('activeDays',active)}
+ function award(key,amount,label){if(events.some(e=>e.key===key))return false;events.push({key,amount,label,date});xp+=amount;write('xpEvents',events);write('xp',xp);markActive();render();if(window.hsToast)window.hsToast(`${label} · +${amount} XP`);else if(typeof toast==='function')toast(`${label} · +${amount} XP`);return true}
+ function earned(){return badges.filter(b=>b[3]()).map(b=>b[0])}
+ function streak(){let check=active.includes(date)?date:dateOffset(-1),n=0;while(active.includes(check)){n++;let d=new Date(check+'T12:00:00');d.setDate(d.getDate()-1);check=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}return n}
+ function render(){
+  const level=Math.floor(xp/100)+1, within=xp%100, earnedBadges=earned();
+  $('#levelNumber').textContent=level;$('#levelName').textContent=levelNames[Math.min(level-1,levelNames.length-1)];$('#xpNumber').textContent=xp;$('#xpNext').textContent=100-within;$('#xpBar').style.width=within+'%';
+  $('#streakNumber').textContent=streak();$('#activityNumber').textContent=events.length;$('#badgeNumber').textContent=earnedBadges.length;
+  $('#badgeShelf').innerHTML=badges.map(b=>`<span class="badge-chip ${earnedBadges.includes(b[0])?'':'locked'}" title="${b[3]()?'Unlocked':'Locked'}">${b[1]} ${b[2]} ${earnedBadges.includes(b[0])?'✓':'·'}</span>`).join('');
+  $('#missionDay').textContent=new Intl.DateTimeFormat(undefined,{weekday:'long',month:'short',day:'numeric'}).format(new Date());$('#missionTitle').textContent=mission[0];$('#missionText').textContent=mission[1];
+  const done=missionsDone.includes(date);$('#missionDone').disabled=done;$('#missionDone').textContent=done?'Mission completed ✓':'Complete today’s mission';$('#missionPanel').classList.toggle('mission-done',done);$('#missionNote').textContent=done?'You did something for yourself today. Come back tomorrow for a new mission.':'A fresh mission each day. Missing a day never erases your progress.';
+  const week=Array.from({length:7},(_,i)=>dateOffset(-i));const weekEvents=events.filter(e=>week.includes(e.date));const weekMissions=missionsDone.filter(d=>week.includes(d)).length;const weekDays=active.filter(d=>week.includes(d)).length;
+  $('#weeklySummary').textContent=`This week, you showed up on ${weekDays} day${weekDays===1?'':'s'}, completed ${weekEvents.length} activities and finished ${weekMissions} daily mission${weekMissions===1?'':'s'}. Small steps still count.`;
+ }
+ // Daily mission only awards once, even if the button is tapped repeatedly.
+ $('#missionDone').addEventListener('click',()=>{if(missionsDone.includes(date))return;missionsDone.push(date);write('missionsDone',missionsDone);award('mission:'+date,20,'Daily mission');render()});
+ // Reward meaningful actions once per item/day. Repeating taps cannot farm XP.
+ document.addEventListener('click',e=>{
+  const day=e.target.closest('[data-day]');if(day){const i=day.dataset.day;setTimeout(()=>{if(read('days',[]).includes(+i))award('journey:'+i,15,'Journey step completed')},0);}
+  if(e.target.closest('#boundaryBtn'))setTimeout(()=>{if(read('boundary',[]).includes(date))award('boundary:'+date,10,'Boundary honoured')},0);
+  if(e.target.closest('#saveEntry')){const text=$('#journalText').value.trim();if(text)setTimeout(()=>award('journal:'+date,10,'Journal entry saved'),0)}
+  if(e.target.closest('#moodChoices .choice')){write('moodDate',date);award('mood:'+date,5,'Daily check-in');}
+ },true);
+ document.addEventListener('change',e=>{if(e.target.matches('#dailyTasks input')&&e.target.checked){const i=[...$$('#dailyTasks input')].indexOf(e.target);award('care:'+date+':'+i,5,'Self-care step')}});
+ // Daily checklist resets on the user's local calendar day (the old version stayed checked forever).
+ const savedTaskDate=read('tasksDate','');if(savedTaskDate!==date){write('tasksDate',date);write('tasks',[]);$$('#dailyTasks input').forEach(c=>{c.checked=false;c.closest('.task').classList.remove('done')})}
+ // Keep existing mood selection visible after refresh.
+ const savedMoodDate=read('moodDate','');const savedMood=savedMoodDate===date?read('mood',''):'';$$('#moodChoices .choice').forEach(b=>b.classList.toggle('selected',b.textContent===savedMood));
+ render();
+})();
+</script>
+
+</body></html>
